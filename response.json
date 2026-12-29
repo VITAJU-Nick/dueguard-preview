@@ -1,0 +1,20 @@
+{
+  "status": "MISMATCH",
+  "due_date": "2027-03-30",
+  "cutoff": {
+    "local_date": "2027-03-30",
+    "local_time": "17:00",
+    "time_zone": "Europe/London",
+    "offset": "+01:00",
+    "utc_instant": "2027-03-30T16:00:00Z"
+  },
+  "issues": ["DUE_DATE_MISMATCH"],
+  "canAuthorizePayment": false,
+  "canCertifyLegalDeadline": false,
+  "calendar_versions": { "GB-ENG-WLS-BANK": "GB-ENG-WLS-BANK-2026-12-28" },
+  "sources": [{
+    "id": "GB-ENG-WLS-BANK",
+    "source": "https://www.gov.uk/bank-holidays",
+    "scope": "England and Wales published bank holidays only; not all actual banking/settlement hours."
+  }]
+}
