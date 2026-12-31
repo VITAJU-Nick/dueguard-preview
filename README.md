@@ -35,3 +35,11 @@ A deadline depends on the applicable contract, law, organization and actual oper
 If public repository issues are enabled, use synthetic dates and generic use cases only to suggest improvements. Do not post real contracts, names, customer records, account numbers, payment amounts, credentials, access tokens, or internal documents. Do not submit security-sensitive details through public issues. No support-response commitment is made during preview.
 
 See [NOTICE](NOTICE.md) for scope and rights information.
+
+## VITAJU product catalogue and current feedback
+
+- [Explore all twelve VITAJU Guard previews](https://github.com/VITAJU-Nick/VITAJU-Nick#vitaju--guard-series).
+- [Read the existing synthetic example](request.json). This is a documentation illustration, not a live API or customer result.
+- [Share workflow feedback or documentation issues](https://github.com/VITAJU-Nick/dueguard-preview/issues). This is the current GitHub feedback route, superseding any earlier proposed or conditional route above.
+
+Feedback is voluntary: tell us what workflow you would want to review and what outcome would help. Use invented examples only; never share customer records, private configurations, credentials or personal information.
